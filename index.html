@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini ERP Loja</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<h1>🛒 Mini ERP</h1>
+
+<nav>
+  <button onclick="mostrar('venda')">Venda</button>
+  <button onclick="mostrar('compra')">Compra</button>
+  <button onclick="mostrar('clientes')">Clientes</button>
+  <button onclick="mostrar('total')">Total</button>
+</nav>
+
+<section id="venda" class="modulo">
+  <h2>Venda</h2>
+  <input id="vendaValor" type="number" placeholder="Valor">
+  <button onclick="registrarVenda()">Registrar</button>
+</section>
+
+<section id="compra" class="modulo">
+  <h2>Compra</h2>
+  <input id="compraValor" type="number" placeholder="Valor">
+  <button onclick="registrarCompra()">Registrar</button>
+</section>
+
+<section id="clientes" class="modulo">
+  <h2>Clientes</h2>
+  <input id="clienteNome" placeholder="Nome">
+  <button onclick="addCliente()">Adicionar</button>
+  <ul id="listaClientes"></ul>
+</section>
+
+<section id="total" class="modulo">
+  <h2>Total</h2>
+  <p id="resumo"></p>
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
